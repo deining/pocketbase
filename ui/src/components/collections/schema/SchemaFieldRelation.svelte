@@ -40,7 +40,7 @@
         }
     }
 
-    $: selectedColection = $collections.find((c) => c.id == field.collectionId) || null;
+    $: selectedCollection = $collections.find((c) => c.id == field.collectionId) || null;
 
     function loadDefaults() {
         field.maxSelect = 1;
@@ -144,8 +144,8 @@
                             class="ri-information-line link-hint"
                             use:tooltip={{
                                 text: [
-                                    `Whether on ${selectedColection?.name || "relation"} record deletion to delete also the current corresponding collection record(s).`,
-                                    !isSingle ? `For "Multiple" relation fields the cascade delete is triggered only when all ${selectedColection?.name || "relation"} ids are removed from the corresponding record.` : null
+                                    `Whether on ${selectedCollection?.name || "relation"} record deletion to delete also the current corresponding collection record(s).`,
+                                    !isSingle ? `For "Multiple" relation fields the cascade delete is triggered only when all ${selectedCollection?.name || "relation"} ids are removed from the corresponding record.` : null
                                 ].filter(Boolean).join("\n\n"),
                                 position: "top",
                             }}

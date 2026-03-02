@@ -77,7 +77,7 @@
 
                     while (items.length) {
                         if (yieldedId != currentYieldId) {
-                            break; // new yeild has been started
+                            break; // new yield has been started
                         }
 
                         const subset = items.splice(0, 10);

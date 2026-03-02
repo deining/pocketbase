@@ -166,7 +166,7 @@ func (r *RecordFieldResolver) updateQueryWithCollectionListRule(c *Collection, t
 
 	expr, err := search.FilterData(*c.ListRule).BuildExpr(&cloneR)
 	if err != nil {
-		return fmt.Errorf("to buld %q list rule join subquery filter expression: %w", c.Name, err)
+		return fmt.Errorf("to build %q list rule join subquery filter expression: %w", c.Name, err)
 	}
 
 	query.AndWhere(expr)

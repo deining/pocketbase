@@ -275,7 +275,7 @@ func TestCronStartStop(t *testing.T) {
 		test2++
 	})
 
-	// call twice Start to check if the previous ticker will be reseted
+	// call twice Start to check if the previous ticker will be reset
 	c.Start()
 	c.Start()
 

@@ -62,7 +62,7 @@ func (m *Record) SetRandomPassword() string {
 	pass := security.RandomString(30)
 
 	m.Set(FieldNamePassword, pass)
-	m.RefreshTokenKey() // manually refresh the token key because the plain password is resetted
+	m.RefreshTokenKey() // manually refresh the token key because the plain password is reset
 
 	// unset the plain value to skip the field validators
 	if raw, ok := m.GetRaw(FieldNamePassword).(*PasswordFieldValue); ok {
